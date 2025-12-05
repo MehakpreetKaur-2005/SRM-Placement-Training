@@ -1,0 +1,59 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+.traffic{
+    background-color:white;
+    display:flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content:center;
+    height:100vh;
+    gap:20px;
+}
+.rectangle{
+    width:100px;
+    height:275px;
+    background-color:black;
+    border-radius:15px;
+}
+p{
+    width:60px;
+    height:60px;
+    background-color:grey;
+    margin:25px;
+    margin-left:25px;
+    border-radius:50%;
+    gap:10px;
+}
+.stop{
+  
+}
+.red{
+    background-color:grey;
+}
+.yellow{
+    background-color:grey;
+}
+.green{
+    background-color:grey;
+}
+.btn{
+    display:flex;
+    flex-direction:column;
+    align-items:left;
+    justify-content:left;
+    gap:70px;
+    
+}
+
+button{
+    background-color:#24A0ED;
+    color: white;
+    border:none;
+    padding:5px;
+    width:80px;
+    height:30px;
+    border-radius:12px;
+}
